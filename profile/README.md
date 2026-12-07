@@ -148,6 +148,10 @@ through Smartable.
 - The seed and every key derived from it are held in a Rust key core, which
   signs a transaction or a message only after reading it itself. Releases use
   it from 3.0.0.
+- From 3.1.0 a new recovery phrase is made in the key core and its words are
+  shown as pictures the core draws. A phrase, a split-backup share or a
+  private key is typed on the wallet's own keyboard straight into the core,
+  not through the phone's keyboard app.
 
 </details>
 
