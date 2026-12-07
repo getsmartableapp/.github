@@ -189,7 +189,7 @@ part of the app that keeps it non-custodial on the phone: the Rust key core
 that holds the seed and every key and signs, how a typed password becomes key
 material, where secrets are stored, how the PIN and its lockout work, how a
 recovery phrase is split for backup, and the hardware key the wallet is sealed
-under. It is licensed under Apache-2.0; the current version is 2.0.1, and each
+under. It is licensed under Apache-2.0; the current version is 3.0.0, and each
 release here comes with `SHA256SUMS` and a SLSA build-provenance attestation.
 The same releases are on [GitLab](https://gitlab.com/getsmartable-app/core).
 
